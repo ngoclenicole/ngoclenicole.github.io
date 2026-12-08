@@ -219,7 +219,7 @@
   /* ---------- Floating mini tower: visible from Social Media (first work area) down,
      not on the Work section itself, which already shows the big tower ---------- */
   var mini = document.getElementById('mini-tower');
-  var firstWorkArea = document.getElementById('social-media');
+  var firstWorkArea = document.getElementById('smm');
   if (mini && firstWorkArea) {
     var miniToggle = mini.querySelector('.mini-tower__toggle');
     var miniLinks = Array.prototype.slice.call(mini.querySelectorAll('.mt'));
