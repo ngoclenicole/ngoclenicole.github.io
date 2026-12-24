@@ -931,6 +931,9 @@ html:not(.js) .scroll-progress { display: none; }   /* no JS: no strip */
   .blog-data { grid-template-columns: minmax(0, 2.17fr) minmax(0, 1.84fr); align-items: stretch; }
   .blog-data .frame { display: flex; align-items: center; justify-content: center; }
 }
+/* The search-results image was replaced by a slightly taller one (1245x685);
+   keep the earlier image's shape (1332x722) so the frame keeps its size */
+.blog-data .frame--data .blog-data__serp { aspect-ratio: 1332 / 722; }
 .stack { display: grid; gap: var(--s3); align-content: start; }
 .sub-title--first { margin-top: 0; }
 
