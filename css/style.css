@@ -868,7 +868,13 @@ html:not(.js) .scroll-progress { display: none; }   /* no JS: no strip */
   background: var(--paper);
   border: var(--border);
   box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.12s, box-shadow 0.12s;
 }
+/* Logos link to their fanpages: pressed in slightly on hover, like the site's buttons */
+.brand-logos a { display: block; border-radius: 50%; }
+.brand-logos a:hover img { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.lead a { text-underline-offset: 3px; }
+.lead a:hover { text-decoration-color: var(--yellow); text-decoration-thickness: 3px; }
 .scope-label { font-weight: 700; margin-bottom: var(--s2); }
 .panel-desc { max-width: 75ch; margin-bottom: var(--s4); }
 /* The opening description of each Multi-format tab is bold */
