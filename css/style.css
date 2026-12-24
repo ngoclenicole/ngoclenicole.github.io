@@ -994,6 +994,10 @@ html:not(.js) .scroll-progress { display: none; }   /* no JS: no strip */
 /* Tall frame shaped like the ad screenshots (the first one is 421x647) so they fill it with
    little or no white space, without cropping */
 .frame--ad { aspect-ratio: 421 / 647; }
+/* Fanpage post screenshots (Qua She Me): one shared 8:9 frame, filled from the top,
+   so posts of slightly different heights all get the same frame */
+.frame--post { aspect-ratio: 8 / 9; }
+.frame--post img { object-position: top; }
 /* Square video thumbnail: crop to the centre so the speaker fills the frame; once playing
    (controls on) show the whole video instead */
 .frame--crop video { object-fit: cover; object-position: center; }
